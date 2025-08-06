@@ -1,11 +1,5 @@
 # goroutines
 
-Este projeto demonstra o uso de goroutines, canais e sync.WaitGroup em Go para realizar tarefas concorrentes com sincronização.
+Fiz esse código para praticar o uso de goroutines, canais (channels) e WaitGroup em Go.
 
-O programa executa duas tarefas simultaneamente:
-
-Envio de números de 1 a 5.
-
-Envio de letras de A a E.
-
-Enquanto isso, uma terceira goroutine consome os dados de ambos os canais de forma assíncrona usando select.
+A ideia principal foi simular duas tarefas assíncronas: uma enviando números e outra letras. Enquanto isso, uma terceira rotina fica responsável por consumir os dados recebidos de forma concorrente usando select.
